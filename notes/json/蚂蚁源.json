@@ -5,588 +5,199 @@
   "wallpaper": "",
   "sites": [
     {
-      "key": "ncat",
-      "name": "🐱网飞猫",
-      "type": 3,
-      "api": "csp_ncat",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://vcache.qvfic.com/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://vcache.qvfic.com\", \"https://vcache.zwtlzch.cn\", \"https://vlogic.qvfic.com\", \"https://vlogic.zwtlzch.cn\"], \"paths\": {\"home\": \"/v6/vod/home.capi\", \"channel\": \"/vod/channel/list.capi\", \"detail\": \"/v2/vod/detail.capi\", \"search\": \"/vod/search/query\", \"play\": \"/vod/episodePlayUrl\", \"config\": \"/v5/config/appInit.capi\"}, \"auth\": \"私有 capi 接口，双缓存/逻辑域名轮换；需移植请求头与字段映射\", \"note\": \"播放器源类 mk6\"}"
-    },
-    {
-      "key": "kanju",
-      "name": "🎬看剧影视",
-      "type": 3,
-      "api": "csp_kanju",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://kanju90.com/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://kanju90.com\"], \"paths\": {\"home\": \"/v1/feed/home?scope=public&mode=preview&sections=3&cards=10\", \"browse\": \"/v1/browse/catalog?q={kw}&page={page}&limit=24\", \"catalog\": \"/v1/catalog/{id}\", \"play\": \"/v1/playback/resolve/{id}\", \"line\": \"/v1/playback/resolve-line?view=compact\"}, \"auth\": \"wd4 模板 HmacSHA256 签名；secret=557d0e4ae929f438da6bd84412374e6086b8af09b3fed54bf22601d5bf8c54a0\", \"note\": \"wd4 模板，播放器源类 ce4；待签串 {METHOD}\\\\n{PATH}\\\\n{timestamp}\"}"
-    },
-    {
-      "key": "souju",
-      "name": "🔍搜剧AI",
-      "type": 3,
-      "api": "csp_souju",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://baipiaozhe4.com/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://baipiaozhe4.com\"], \"paths\": {\"home\": \"/v1/feed/home\", \"browse\": \"/v1/browse/catalog?q={kw}&page={page}&limit=24\", \"catalog\": \"/v1/catalog/{id}\", \"play\": \"/v1/playback/resolve/{id}\", \"line\": \"/v1/playback/resolve-line?view=compact\"}, \"auth\": \"wd4 模板 HmacSHA256 签名；secret=f39d73aa7a6426203cdee1ef17b31d3b7ea8c23f4c59c62a3a8aa0f39ee5e79d\", \"note\": \"wd4 模板，播放器源类 ig8\"}"
-    },
-    {
-      "key": "jinpai",
-      "name": "🥇金牌影视",
-      "type": 3,
-      "api": "csp_jinpai",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://www.ghw9zwp5.com/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://www.ghw9zwp5.com\", \"https://y2s52n7.com\"], \"paths\": {\"list\": \"/list\", \"detail\": \"/detail\", \"search\": \"/searchByWord\", \"play\": \"/video/episode/url\"}, \"auth\": \"私有 JSON 接口，双域名轮换\", \"note\": \"播放器源类 nb4\"}"
-    },
-    {
-      "key": "girigiri",
-      "name": "🌸GiriGiri动漫",
-      "type": 3,
-      "api": "csp_girigiri",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://ani.girigirilove.com/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://ani.girigirilove.com\", \"https://jpg.girigirilove.net\", \"https://m3u8.girigirilove.com\"], \"paths\": {\"sort\": \"/vodSortList\", \"search\": \"/vodSortSearch\", \"detail\": \"/get_detail\"}, \"auth\": \"动漫专站，图床/播放域名分离；需番剧/分集/集数字段映射\", \"note\": \"播放器源类 zj3\"}"
-    },
-    {
-      "key": "xifan",
-      "name": "🍚稀饭动漫",
-      "type": 3,
-      "api": "csp_xifan",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://api.xifanacg.com/"
-      },
-      "ext": "{\"status\": \"auth\", \"bases\": [\"https://api.xifanacg.com\", \"https://next.xifanacg.com\"], \"paths\": {\"search\": \"/v1/rpc/search_animes\", \"play\": \"/v1/issue-web-playback\"}, \"auth\": \"RPC 搜索；接口 401，需补鉴权头/设备注册\", \"note\": \"播放器源类 cj9\"}"
-    },
-    {
-      "key": "republic",
-      "name": "🏛️动漫共和国",
-      "type": 3,
-      "api": "csp_republic",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://qbfbf.zshtys888.com/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://qbfbf.zshtys888.com\", \"https://www.dongman.to\"], \"paths\": {\"home\": \"/api/v1/app/client/home\", \"active\": \"/listActive\", \"detail\": \"/detail\", \"episodes\": \"/episodes\", \"search\": \"/search\"}, \"auth\": \"私有 JSON，双域名轮换\", \"note\": \"播放器源类 uj7\"}"
-    },
-    {
-      "key": "ganfan",
-      "name": "🍚干饭影视",
-      "type": 3,
-      "api": "csp_ganfan",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt/"
-      },
-      "ext": "{\"status\": \"remote\", \"bases\": [\"https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt\"], \"paths\": {\"remote_config\": \"远程配置文件(含真实域名/密钥)\"}, \"auth\": \"远程配置下发；本地仅存 RSA 公钥+签名+包名 com.juechufsh.android.xpg1\", \"note\": \"播放器源类 ng3\"}"
-    },
-    {
-      "key": "xingdong",
-      "name": "🚀行动影视",
-      "type": 3,
-      "api": "csp_xingdong",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727/"
-      },
-      "ext": "{\"status\": \"remote\", \"bases\": [\"https://1851089669.cdn.123clouddisk.com/1851089669/44107727\"], \"paths\": {\"firmware\": \"远程固件/配置\"}, \"auth\": \"远程配置下发；本地 RSA 公钥+签名+包名 com.lxf.sncgtzxyx\", \"note\": \"播放器源类 nj9\"}"
-    },
-    {
-      "key": "jianpian",
-      "name": "🎞️荐片影视",
-      "type": 3,
-      "api": "csp_jianpian",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://api.ztcgi.com/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://api.ztcgi.com\"], \"paths\": {\"domain_config\": \"/api/v2/settings/packageDomainConfig\", \"search\": \"/api/v2/search/videoV2\", \"detail\": \"/api/video/detailv2\"}, \"auth\": \"私有路由；先拉域名配置再走接口；provide/vod/ 实测为空壳\", \"note\": \"播放器源类 fb4\"}"
-    },
-    {
-      "key": "guazi",
-      "name": "🥜瓜子秒播",
-      "type": 3,
-      "api": "csp_guazi",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://api.6a7nnf7.com/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://api.6a7nnf7.com\", \"https://api.rmedphk.com\", \"https://api.umygrx3.com\", \"https://api.w32z7vtd.com\", \"https://sdapi.e2wu4ht.com\"], \"paths\": {\"index\": \"/App/IndexList/index\", \"index_list\": \"/App/IndexList/indexList\", \"play\": \"/App/IndexPlay/playInfo\"}, \"auth\": \"多 API 域名轮换；私有路由，provide/vod/ 返回“不存在的路由”\", \"note\": \"播放器源类 pn3\"}"
-    },
-    {
-      "key": "fenglin",
-      "name": "🍁枫林影视",
-      "type": 5,
-      "api": "csp_fenglin",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://8maple.st/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://8maple.st\"], \"paths\": {\"search\": \"/search/\", \"page\": \"/video/{id}.html\"}, \"auth\": \"HTML myui 模板，需页面采集规则(选择器)；CMS 接口实测 closed\", \"note\": \"播放器源类 v73\"}"
-    },
-    {
-      "key": "jqq",
-      "name": "⭕剧圈圈",
-      "type": 5,
-      "api": "csp_jqq",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://jqqzx.cc/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://jqqzx.cc\", \"https://www.jqqzx.one\"], \"paths\": {\"suggest\": \"/index.php/ajax/suggest\", \"vod\": \"/vod/\", \"detail\": \"/vodshow/id/\", \"play\": \"/play/\"}, \"auth\": \"苹果 CMS 风格 HTML 路由；provide/vod/ 实测 closed，需 HTML 规则\", \"note\": \"播放器源类 jc4\"}"
-    },
-    {
-      "key": "daishu",
-      "name": "🦘袋鼠影视",
-      "type": 5,
-      "api": "csp_daishu",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://daishuys.com/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://daishuys.com\", \"https://dsystv.com\"], \"paths\": {\"index\": \"/movie/index\", \"search\": \"/search.php\", \"play\": \"/play/\"}, \"auth\": \"HTML 页面采集，需选择器规则；双域名\", \"note\": \"播放器源类 sf2\"}"
-    },
-    {
-      "key": "xiaolu",
-      "name": "🦌小鹿快看",
-      "type": 3,
-      "api": "csp_xiaolu",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://cloud.td866181.com/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://cloud.td866181.com\", \"https://jar.td866181.com\"], \"paths\": {\"search\": \"/vod/search\", \"play\": \"/vod/play\", \"rank\": \"/tb-search-rank-model/select\"}, \"auth\": \"私有 JSON；图床腾讯云 xiaolu-1305813478.cos.ap-shanghai.myqcloud.com / 阿里 xiaolu.oss-cn-guangzhou.aliyuncs.com\", \"note\": \"播放器源类 li9\"}"
-    },
-    {
-      "key": "fengbao",
-      "name": "🌪️风暴剧场",
-      "type": 3,
-      "api": "csp_fengbao",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "http://110.42.56.152/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"http://110.42.56.152\", \"http://156.238.228.37\", \"http://43.248.128.141\", \"https://1371000043-h0w159sjy4.ap-shanghai.tencentscf.com\", \"https://api.meshjudge.com\", \"https://api.novarixhub.com\"], \"paths\": {\"list\": \"分类榜单\", \"play\": \"播放解析\"}, \"auth\": \"多 IP/域名轮换，健康度切流\", \"note\": \"播放器源类 j73\"}"
-    },
-    {
-      "key": "aikan",
-      "name": "🎭爱看剧场",
-      "type": 3,
-      "api": "csp_aikan",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "http://43.248.117.123/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"http://43.248.117.123\"], \"paths\": {\"list\": \"/v1/vod/lists\", \"search\": \"/v1/search/lists\", \"rank\": \"/v1/vod/ranking\", \"rank_list\": \"/v1/vod/rankingLists\"}, \"auth\": \"REST 私有 JSON，字段需映射\", \"note\": \"播放器源类 u5\"}"
-    },
-    {
-      "key": "gulugulu",
-      "name": "🔊咕噜咕噜",
-      "type": 3,
-      "api": "csp_gulugulu",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "http://103.45.132.22/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"http://103.45.132.22\", \"http://111.170.58.215\", \"http://114.66.60.166\"], \"paths\": {\"api\": \"/app/bn/v2\"}, \"auth\": \"ECDH 加密专线，多 IP 轮换；需移植 ECDH 加解密\", \"note\": \"播放器源类 mo3\"}"
-    },
-    {
-      "key": "aiting",
-      "name": "🎧爱听短剧",
-      "type": 3,
-      "api": "csp_aiting",
+      "key": "zy360",
+      "name": "🎬360资源",
+      "type": 1,
+      "api": "https://360zyzz.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
       "indexs": 1,
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://ts3.txs12.com/"
-      },
-      "ext": "{\"status\": \"ready\", \"bases\": [\"https://ts3.txs12.com\"], \"paths\": {\"feed\": \"/playlet/list-video?page_size=20&cursor={cursor}\", \"search\": \"/playlet/search-video?keyword={kw}&page=1&size=20\", \"detail\": \"/playlet/video/{id}/info\", \"play\": \"/playlet/video/{id}/items\"}, \"auth\": \"公共头 UA=okhttp/5.3.2, appName=com.listenxs.txsplayer, vc=521430, vn=1.4.3, channel=defChannel；deviceId/publicId/m2 为本地稳定 UUID；云端实测跑通\", \"note\": \"唯一 ready 源；feed=data.recommendations[], play=data[].video_id/url\"}"
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36"
+      }
     },
     {
-      "key": "xingya",
-      "name": "🌟星芽短剧",
-      "type": 3,
-      "api": "csp_xingya",
+      "key": "wujin",
+      "name": "♾️无尽资源",
+      "type": 1,
+      "api": "https://api.wujinapi.me/api.php/provide/vod",
       "searchable": 1,
-      "quickSearch": 0,
+      "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
       "indexs": 1,
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://app.whjzjx.cn/"
-      },
-      "ext": "{\"status\": \"auth\", \"bases\": [\"https://app.whjzjx.cn\", \"https://u.shytkjgs.com\"], \"paths\": {\"login\": \"/user/v1/account/login\", \"home\": \"/cloud/v2/theater/home_page\", \"detail\": \"/v2/theater_parent/detail\", \"search\": \"/v3/search\"}, \"auth\": \"先 POST 登录换 token，带 authorization/dev_token；401 重试刷新；x-app-id=7, platform=1\", \"note\": \"auth 类\"}"
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36"
+      }
     },
     {
-      "key": "xigua",
-      "name": "🍉西瓜短剧",
-      "type": 3,
-      "api": "csp_xigua",
+      "key": "heima",
+      "name": "🐎黑马资源",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod",
       "searchable": 1,
-      "quickSearch": 0,
+      "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
       "indexs": 1,
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://www.xgshort.com/"
-      },
-      "ext": "{\"status\": \"auth\", \"bases\": [\"https://www.xgshort.com\"], \"paths\": {\"guest\": \"/api/auth/guest-login\", \"search\": \"/api/list/fuzzysearch\", \"filters\": \"/api/list/getfiltersdata\", \"episodes\": \"/api/video/episodes\", \"play\": \"/api/video/url/query\"}, \"auth\": \"POST /api/auth/guest-login 取 access_token，Authorization: Bearer；Referer=https://www.xgshort.com/\", \"note\": \"auth 类\"}"
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36"
+      }
     },
     {
-      "key": "hema",
-      "name": "🦛河马短剧",
-      "type": 3,
-      "api": "csp_hema",
+      "key": "sdzy",
+      "name": "⚽山东资源",
+      "type": 1,
+      "api": "https://sdzyapi.com/api.php/provide/vod",
       "searchable": 1,
-      "quickSearch": 0,
+      "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
       "indexs": 1,
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://freevideo.dzkjk.cn/free-video-portal/portal//"
-      },
-      "ext": "{\"status\": \"auth\", \"bases\": [\"https://freevideo.dzkjk.cn/free-video-portal/portal/\", \"https://freevideo.zqqds.cn/free-video-portal/portal/\"], \"paths\": {\"feed\": \"RPC getFeed\", \"search\": \"RPC searchDramas\", \"detail\": \"RPC getDramaDetail\", \"play\": \"RPC resolveEpisodePlayback\"}, \"auth\": \"门户 RPC；ensureRegisteredUserId 设备注册；响应字段含解密\", \"note\": \"auth+字段解密\"}"
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36"
+      }
     },
     {
-      "key": "huahua",
-      "name": "🌸花花短剧",
-      "type": 3,
-      "api": "csp_huahua",
+      "key": "subocj",
+      "name": "⚡速播采集",
+      "type": 1,
+      "api": "https://subocj.com/api.php/provide/vod",
       "searchable": 1,
-      "quickSearch": 0,
+      "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
       "indexs": 1,
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://huahua.baibaipei.com/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://huahua.baibaipei.com\", \"https://csj-sp.csjdeveloper.com/csj_sp/api/v1\"], \"paths\": {\"home\": \"/app/home/page\", \"list\": \"/app/drama/list\", \"detail\": \"/app/drama/detail\"}, \"auth\": \"ensureDjxToken 换令牌；X-Salt/X-Nonce/X-Timestamp/X-Signature=HmacSHA256Hex(DJX_KEY_D, timestamp+nonce+body)；body 经 ECB 加密\", \"note\": \"HMAC-SHA256 + AES-ECB\"}"
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36"
+      }
     },
     {
-      "key": "qimao",
-      "name": "🐱七猫短剧",
-      "type": 3,
-      "api": "csp_qimao",
+      "key": "tyyszy",
+      "name": "🌐天涯资源",
+      "type": 1,
+      "api": "https://tyyszy.com/api.php/provide/vod",
       "searchable": 1,
-      "quickSearch": 0,
+      "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
       "indexs": 1,
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://api-gw.wtzw.com/"
-      },
-      "ext": "{\"status\": \"auth\", \"bases\": [\"https://api-gw.wtzw.com\", \"https://api-store.qmplaylet.com\", \"https://api-read.qmplaylet.com\"], \"paths\": {\"tag\": \"/playlet/api/v2/list-by-tagId\", \"search\": \"/api/v1/playlet/search\", \"play\": \"/player/api/v1/playlet/info\"}, \"auth\": \"核对登录态/设备头与播放字段\", \"note\": \"auth 类\"}"
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36"
+      }
     },
     {
-      "key": "hongguo",
-      "name": "🍎红果短剧",
-      "type": 3,
-      "api": "csp_hongguo",
+      "key": "heiliao",
+      "name": "🌸黑料动漫",
+      "type": 1,
+      "api": "https://www.heiliaozyapi.com/api.php/provide/vod/at/seaxml/",
       "searchable": 1,
-      "quickSearch": 0,
+      "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
       "indexs": 1,
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://api5-normal-sinfonlinea.fqnovel.com/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://api5-normal-sinfonlinea.fqnovel.com\", \"https://api5-normal-sinfonlineb.fqnovel.com\", \"https://novel.snssdk.com\", \"https://hongguoduanju.com\"], \"paths\": {\"feed\": \"/reading/bookapi/video_tab/multi_video_model/v1\", \"search\": \"/reading/bookapi/search/tab/v\", \"landpage\": \"/reading/distribution/category/landpage/v/\", \"detail\": \"/detail\", \"player\": \"/player/\"}, \"auth\": \"自研 Signer/MobilePlaybackSigner/PlayerSigner，MD5+AesV3 字节序拼接+Base64URL，配套设备会话；风控强，优先级最低\", \"note\": \"强签名\"}"
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36"
+      }
     },
     {
-      "key": "kids",
-      "name": "🧒少儿启蒙",
-      "type": 3,
-      "api": "csp_kids",
+      "key": "hongniu",
+      "name": "🐂红牛资源",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod",
       "searchable": 1,
-      "quickSearch": 0,
+      "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
       "indexs": 1,
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://vd.ubestkid.com/"
-      },
-      "ext": "{\"status\": \"auth\", \"bases\": [\"https://vd.ubestkid.com\", \"https://www.tuxiaobei.com\"], \"paths\": {\"belerhu\": \"/api/v1/bv/video\", \"tuxiao_list\": \"/list/mip-data\", \"tuxiao_play\": \"/play/\", \"tuxiao_search\": \"/search/index\"}, \"auth\": \"核对登录态/设备头；resolvePlayUrl/resolveTuxiaobeiPlayUrl 提取地址\", \"note\": \"auth 类\"}"
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36"
+      }
     },
     {
-      "key": "tangdou",
-      "name": "💃糖豆广场舞",
-      "type": 3,
-      "api": "csp_tangdou",
+      "key": "guangsu",
+      "name": "💡光速资源",
+      "type": 0,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
-      "quickSearch": 0,
+      "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
       "indexs": 1,
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://api-h5.tangdou.com/"
-      },
-      "ext": "{\"status\": \"auth\", \"bases\": [\"https://api-h5.tangdou.com\"], \"paths\": {\"feed\": \"/mtangdou/home/feed\", \"search\": \"/mtangdou/search\", \"play\": \"/mtangdou/video/play\"}, \"auth\": \"Referer=https://www.tangdou.com/；核对登录态\", \"note\": \"auth 类\"}"
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36"
+      }
     },
     {
-      "key": "bilibili",
-      "name": "📺哔哩哔哩",
-      "type": 3,
-      "api": "csp_bilibili",
+      "key": "huya",
+      "name": "🐯虎牙资源",
+      "type": 0,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
-      "quickSearch": 0,
+      "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
       "indexs": 1,
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://api.bilibili.com/"
-      },
-      "ext": "{\"status\": \"sign\", \"bases\": [\"https://api.bilibili.com\"], \"paths\": {\"feed\": \"/x/polymer/web-dynamic/v1/feed/all\", \"search\": \"/x/space/wbi/arc/search\", \"play\": \"/x/player/wbi/playurl\", \"dm\": \"/x/v2/dm/post\", \"reply\": \"/x/v2/reply/wbi/main\"}, \"auth\": \"WBI 签名(mixinKey+webkey 排序拼接)；dash 解析\", \"note\": \"sign 类\"}"
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36"
+      }
     },
     {
-      "key": "cctv",
-      "name": "📽️央视片库",
-      "type": 3,
-      "api": "csp_cctv",
+      "key": "mdzy",
+      "name": "🍔麦当资源",
+      "type": 0,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
       "searchable": 1,
-      "quickSearch": 0,
+      "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
       "indexs": 1,
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "/"
-      },
-      "ext": "{\"status\": \"auth\", \"bases\": [\"\"], \"paths\": {\"detail\": \"cctv_library_detail\", \"player\": \"cctv_library_player\"}, \"auth\": \"电视剧/纪录片/动画/特别节目点播；核对登录态\", \"note\": \"auth 类\"}"
-    },
-    {
-      "key": "beauty",
-      "name": "📱美女短视频",
-      "type": 4,
-      "api": "csp_beauty",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "changeable": 1,
-      "indexs": 1,
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36",
-        "Referer": "https://h5.video.weibo.com/"
-      },
-      "ext": "{\"status\": \"auth\", \"bases\": [\"https://h5.video.weibo.com\", \"https://m.weibo.cn\", \"https://v.kuaishou.com\", \"https://www.acfun.cn\", \"https://www.xiaohongshu.com\"], \"paths\": {\"feed\": \"短视频信息流\", \"resolve\": \"短链展开解析\"}, \"auth\": \"多平台无水印提取；需补各站设备头\", \"note\": \"短视频 type 4\"}"
+        "User-Agent": "Mozilla/5.0 (Linux; Android 13; K60) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/120 Mobile Safari/537.36"
+      }
     }
   ],
   "lives": [
     {
-      "name": "电视直播(远程下发)",
+      "name": "APTV 国际频道",
       "type": 0,
-      "url": "",
-      "playerType": 2,
-      "ext": {
-        "note": "RemoteTvBoxLiveSource(id/name/url)，由远程配置下发 IPTV 列表；本地无硬编码地址"
-      }
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "playerType": 2
+    },
+    {
+      "name": "综合直播",
+      "type": 0,
+      "url": "http://193.123.86.190:14888/TV/iptv.php",
+      "playerType": 2
     }
   ],
   "parses": [
     {
-      "name": "抖音解析",
+      "name": "聚合HLS",
       "type": 0,
-      "url": "",
-      "ext": {
-        "flag": [
-          "douyin"
-        ],
-        "note": "RemoteParseApi: url/regex/requestMethod/requestParams/headers，待填解析器地址"
-      }
+      "url": "https://jx.hls.one/?url="
     },
     {
-      "name": "B站解析",
+      "name": "77解析",
       "type": 0,
-      "url": "",
-      "ext": {
-        "flag": [
-          "bilibili"
-        ],
-        "note": "本地解析器+配置，BV/AV/b23，dash 下载"
-      }
+      "url": "https://jx.77flv.cc/?url="
     },
     {
-      "name": "微博解析",
+      "name": "8090",
       "type": 0,
-      "url": "",
-      "ext": {
-        "flag": [
-          "weibo"
-        ],
-        "note": "RemoteParseApi，视频/图集/实况图"
-      }
+      "url": "https://www.8090g.cn/?url="
     },
     {
-      "name": "快手解析",
+      "name": "M3u8TV",
       "type": 0,
-      "url": "",
-      "ext": {
-        "flag": [
-          "kuaishou"
-        ],
-        "note": "RemoteParseApi，视频/图集去水印"
-      }
+      "url": "https://jx.m3u8.tv/jiexi/?url="
     },
     {
-      "name": "AcFun解析",
+      "name": "冰豆",
       "type": 0,
-      "url": "",
-      "ext": {
-        "flag": [
-          "acfun"
-        ],
-        "note": "RemoteParseApi，番剧/视频 m3u8"
-      }
-    },
-    {
-      "name": "小红书解析",
-      "type": 0,
-      "url": "",
-      "ext": {
-        "flag": [
-          "xhs"
-        ],
-        "note": "RemoteParseApi，图集/实况图"
-      }
-    },
-    {
-      "name": "影视线路解析",
-      "type": 1,
-      "url": "",
-      "ext": {
-        "flag": [
-          "youku",
-          "iqiyi",
-          "tencent",
-          "mgtv"
-        ],
-        "note": "RemoteParseApi+RemoteMovieSearchApi(rule/playRule/detailRule)，爱腾优芒"
-      }
-    },
-    {
-      "name": "资源嗅探",
-      "type": 0,
-      "url": "",
-      "ext": {
-        "flag": [
-          "sniffer"
-        ],
-        "note": "网页内 m3u8/mp4 提取，本地嗅探器，影视仓内不适用纯 JSON"
-      }
+      "url": "https://bd.jx.cn/?url="
     }
   ],
   "doh": [
@@ -609,18 +220,14 @@
   ],
   "rules": [
     {
-      "name": "去水印",
+      "name": "去广告",
       "hosts": [
-        "douyin",
-        "kuaishou",
-        "weibo",
-        "xiaohongshu",
-        "acfun"
+        "magnet"
       ],
       "regex": [
-        "分享",
-        "去水印",
-        "解析"
+        "最新",
+        "直播",
+        "更新"
       ]
     }
   ]
